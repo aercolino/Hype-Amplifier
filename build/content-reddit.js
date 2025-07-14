@@ -1,4 +1,4 @@
-// Hyped News Amplifier - (C) Andrea Ercolino, http://andowebsit.es
+// Hyped News Amplifier - (C) Andrea Ercolino, https://mondotondo.com
 
 const MESSAGES_ON_THE_FIRST_PAGE = 5; // units
 const MESSAGES_ON_THE_USER_PAGES = 2; // units
