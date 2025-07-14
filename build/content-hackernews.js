@@ -63,15 +63,22 @@ class HackerNewsAmplifier extends Amplifier {
     }
   }
 
+  setMessagesWidth() {
+    const firstMessage = document.querySelector('td:nth-child(3).title').parentElement;
+    const table = firstMessage.parentElement.parentElement;
+    table.style.width = '100%'; // force the maximum table width
+
+    const tableWidth = firstMessage.clientWidth;
+    const messageNumberWidth = firstMessage.querySelector(':scope .title').clientWidth;
+    const upButtonWidth = firstMessage.querySelector(':scope .votelinks').clientWidth;
+    this.messagesWidth = tableWidth - upButtonWidth - messageNumberWidth;
+  }
+
   start() {
     this.pathname = document.location.pathname;
     this.waitForPage()
         .then(() => {
-          const tableWidth = document.getElementById('pagespace').clientWidth;
-          const firstMessage = document.querySelector('td:nth-child(3).title').parentElement;
-          const messageNumberWidth = firstMessage.querySelector(':scope .title').clientWidth;
-          const upButtonWidth = firstMessage.querySelector(':scope .votelinks').clientWidth;
-          this.messagesWidth = tableWidth - upButtonWidth - messageNumberWidth;
+          this.setMessagesWidth();
           this.amplify();
         })
         .catch((reason) => {
