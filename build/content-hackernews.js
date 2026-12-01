@@ -30,7 +30,7 @@ class HackerNewsAmplifier extends Amplifier {
   }
 
   static commentsElements() {
-    return this.elementsMatchingCount(/^\s*\d+(?:\.\d+)?\s+comments?\s*$/i);
+    return this.elementsMatchingCount(/^\s*(?:discuss|\d+(?:\.\d+)?\s+comments?)\s*$/i);
   }
 
   static elementsMatchingCount(pattern) {
