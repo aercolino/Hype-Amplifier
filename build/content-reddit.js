@@ -142,25 +142,25 @@ class RedditAmplifier extends Amplifier {
     this.previousMessagesCount = 0;
 
     this.waitForMessagesListElement()
-        .then((element) => {
-          this.messagesListElement = element;
-          return this.waitForFirstPage();
-        })
-        .then(() => {
-          const firstMessage = this.messagesListElement.children[0];
-          this.messagesWidth = firstMessage.clientWidth;
-          this.messagesListObserver = new MutationObserver(() => {
-            // This observer is only used to detect when the Reddit page starts loading a new block of news (infinite scrolling)
-            this.messagesListObserver.disconnect();
-            // From then on, we look for newly added news, between adjacent checks, at regular intervals of time
-            this.nextCheck = setInterval(this.amplifyIfNewsChanged.bind(this), WAIT_FOR_NEWS_DELAY);
-          });
-          // Initially, we look for newly added news. Here a timeout would be enough, but it's easier to re-use the interval start
+      .then((element) => {
+        this.messagesListElement = element;
+        return this.waitForFirstPage();
+      })
+      .then(() => {
+        const firstMessage = this.messagesListElement.children[0];
+        this.messagesWidth = firstMessage.clientWidth;
+        this.messagesListObserver = new MutationObserver(() => {
+          // This observer is only used to detect when the Reddit page starts loading a new block of news (infinite scrolling)
+          this.messagesListObserver.disconnect();
+          // From then on, we look for newly added news, between adjacent checks, at regular intervals of time
           this.nextCheck = setInterval(this.amplifyIfNewsChanged.bind(this), WAIT_FOR_NEWS_DELAY);
-        })
-        .catch((reason) => {
-          console.log(`Failed start for ${this.pathname} because`, reason.message ?? reason);
         });
+        // Initially, we look for newly added news. Here a timeout would be enough, but it's easier to re-use the interval start
+        this.nextCheck = setInterval(this.amplifyIfNewsChanged.bind(this), WAIT_FOR_NEWS_DELAY);
+      })
+      .catch((reason) => {
+        console.log(`Failed start for ${this.pathname} because`, reason.message ?? reason);
+      });
   }
 }
 
