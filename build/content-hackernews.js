@@ -26,11 +26,16 @@ class HackerNewsAmplifier extends Amplifier {
   }
 
   static pointsElements() {
-    return document.querySelectorAll('.score');
+    return this.elementsMatchingCount(/^\s*\d+(?:\.\d+)?\s+points?\s*$/i);
   }
 
   static commentsElements() {
-    return document.querySelectorAll('.subtext :nth-child(6)');
+    return this.elementsMatchingCount(/^\s*\d+(?:\.\d+)?\s+comments?\s*$/i);
+  }
+
+  static elementsMatchingCount(pattern) {
+    return Array.from(document.querySelectorAll('.subtext *'))
+        .filter((element) => pattern.test(element.textContent));
   }
 
   static amplifiableElements() {
