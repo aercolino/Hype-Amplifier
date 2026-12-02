@@ -1,39 +1,62 @@
-.hna-rating span {
+.hna-rating {
+  display: block;
+  width: fit-content;
+  height: 20px;
+  margin: 1rem 0 0.25rem;
+  pointer-events: none;
+}
+
+.hna-rating .hna-star {
   display: inline-block;
   position: relative;
   width: 20px;
   height: 20px;
 }
 
-.hna-rating span::after {
+.hna-rating .hna-star::before,
+.hna-rating .hna-star::after {
   content: '\2605';
   font-size: 20px;
+  line-height: 20px;
   position: absolute;
-  color: #777;
-  opacity: 0.1;
+  left: 0;
+  top: 0;
 }
 
-.hna-rating.cold span:nth-child(1)::after {
-  color: #3498DB;
+.hna-rating .hna-star::before {
+  color: #ddd;
   opacity: 1;
 }
 
-.hna-rating.cool span:nth-child(1)::after, .hna-rating.cool span:nth-child(2)::after {
-  color: #3498DB;
-  opacity: 1;
+.hna-rating .hna-star::after {
+  display: none;
 }
 
-.hna-rating.warm span:nth-child(1)::after, .hna-rating.warm span:nth-child(2)::after, .hna-rating.warm span:nth-child(3)::after {
-  color: #3498DB;
-  opacity: 1;
+.hna-rating .hna-star[data-fill="full"]::after,
+.hna-rating .hna-star[data-fill="half"]::after {
+  display: block;
 }
 
-.hna-rating.warmer span:nth-child(1)::after, .hna-rating.warmer span:nth-child(2)::after, .hna-rating.warmer span:nth-child(3)::after, .hna-rating.warmer span:nth-child(4)::after {
-  color: #3498DB;
-  opacity: 1;
+.hna-rating .hna-star[data-fill="half"]::after {
+  clip-path: inset(0 50% 0 0);
 }
 
-.hna-rating.hot span::after {
-  color: #3498DB;
-  opacity: 1;
+.hna-rating.level-1 .hna-star::after {
+  color: #fde68a;
+}
+
+.hna-rating.level-2 .hna-star::after {
+  color: #facc15;
+}
+
+.hna-rating.level-3 .hna-star::after {
+  color: #f97316;
+}
+
+.hna-rating.level-4 .hna-star::after {
+  color: #ef4444;
+}
+
+.hna-rating.level-5 .hna-star::after {
+  color: #7f1d1d;
 }
