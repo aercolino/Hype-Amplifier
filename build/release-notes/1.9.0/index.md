@@ -3,7 +3,7 @@
 
 ## Version 1.9.0
 
-+ Previous Version was **1.8.2** (published on 2014-07-11)
++ Previous Version was [**1.8.2**](https://github.com/aercolino/Hype-Amplifier/releases/tag/v.1.8.2) (published on 2014-07-11)
 
 
 Welcome to version 1.9.0 of Hyped News Amplifier.

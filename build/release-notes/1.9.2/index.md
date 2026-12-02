@@ -3,6 +3,9 @@
 
 ## Version 1.9.2
 
++ Previous Version was [1.9.1](../1.9.1/index.html)
+
+
 Welcome to version 1.9.2 of Hyped News Amplifier.
 
 Reddit support has been updated for its current post layout.

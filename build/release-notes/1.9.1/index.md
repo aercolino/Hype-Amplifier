@@ -3,6 +3,9 @@
 
 ## Version 1.9.1
 
++ Previous Version was [1.9.0](../1.9.0/index.html)
+
+
 Welcome to version 1.9.1 of Hyped News Amplifier.
 
 This is a maintenance update.
