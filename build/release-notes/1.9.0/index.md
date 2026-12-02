@@ -1,10 +1,7 @@
 # Hyped News Amplifier - Release Notes
 
 
-## Version 1.9.0
-
-+ Previous Version was [**1.8.2**](https://github.com/aercolino/Hype-Amplifier/releases/tag/v.1.8.2) (published on 2014-07-11)
-
+## Version 1.9.0 (2021-09-24)
 
 Welcome to version 1.9.0 of Hyped News Amplifier.
 
@@ -54,3 +51,8 @@ This mode is particularly well suited for lists of text and media messages, wher
 + Rewritten all the code
 + Migrated extension manifest to version 3
 + Removed jQuery and jQuery UI dependencies
+
+
+---
+
+Previous Version was [**1.8.2**](../1.8.2/index.html)

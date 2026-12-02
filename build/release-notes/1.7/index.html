@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Hyped News Amplifier - Release Notes</title>
+    <style>
+        body {
+            font-family: Helvetica, arial, sans-serif;
+            font-size: 14px;
+            line-height: 1.6;
+            background-color: #fff;
+            padding: 30px;
+        }
+
+        h1,
+        h2 {
+            color: #000;
+        }
+
+        h2 {
+            font-size: 24px;
+            border-bottom: 1px solid #ccc;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Hyped News Amplifier - Release Notes</h1>
+    <h2>Version 1.7 (2012-04-06)</h2>
+    <p>On <a href="http://news.ycombinator.com/">Hacker News</a> or <a href="http://www.reddit.com/">Reddit</a>, each item has a position in the list, some points, and some comments.</p>
+    <p>Rules specific to the site, taking into account points, comments and aging, determine the position of each item in the list. Top news are those currently most interesting and fresh.</p>
+    <p>However, the sinking crowd hides many hyped news: items with lots of points / comments (signal) sink side by side with all others (noise), and you can only tell them apart by carefully reading numbers of points / comments.</p>
+    <p>Hype-Amplifier makes hyped items stand out by shifting noise to the right. List order is preserved, so that it's just a visual amplification that plays nice with the rules you are used to.</p>
+    <p>You can configure how much points and comments count to one another. By default it is 50/50. If you set 20% points / 80% comments, it means that you want comments count 4 times more than points, thus having on the left items with more comments.</p>
+    <p>100% points / 0% comments means comments are ignored.</p>
+    <p>0% points / 100% comments means points are ignored.</p>
+    <p>Remember to Save your changes and to reload the page.</p>
+    <ul>
+        <li>Currently works with Hacker News, and Reddit.</li>
+        <li>Code available at <a href="https://github.com/aercolino/Hype-Amplifier">https://github.com/aercolino/Hype-Amplifier</a></li>
+    </ul>
+    <hr>
+    <p>Previous version: History before version 1.7 is lost.</p>
+</body>
+
+</html>
