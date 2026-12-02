@@ -19,4 +19,4 @@ Reddit support has been updated for its current post layout.
 
 ---
 
-Previous Version was [1.9.1](../1.9.1/index.html)
+Previous version was [1.9.1](../1.9.1/index.html)

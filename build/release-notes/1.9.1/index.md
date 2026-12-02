@@ -12,4 +12,4 @@ This is a maintenance update.
 
 ---
 
-Previous Version was [1.9.0](../1.9.0/index.html)
+Previous version was [1.9.0](../1.9.0/index.html)

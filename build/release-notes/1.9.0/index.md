@@ -55,4 +55,4 @@ This mode is particularly well suited for lists of text and media messages, wher
 
 ---
 
-Previous Version was [**1.8.2**](../1.8.2/index.html)
+Previous version was [**1.8.2**](../1.8.2/index.html)
