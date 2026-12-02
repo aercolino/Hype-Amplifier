@@ -1,6 +1,6 @@
 {
   "name": "hypednewsamplifier",
-  "version": "1.9.1",
+  "version": "1.9.2",
   "description": "Google Chrome extension for spotting Hacker News and Reddit most voted and commented messages at a glance",
   "main": "manifest.json",
   "scripts": {
